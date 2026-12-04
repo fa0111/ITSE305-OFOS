@@ -7,15 +7,15 @@ package com.ofos.model;
  * Test Class: RestaurantTest — tests the Restaurant domain entity
  */
 
-import org.junit.Before;
-import org.junit.Test;
-import static org.junit.Assert.*;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantTest {
 
     private Restaurant restaurant;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         restaurant = new Restaurant("R001", "Pizza Hut", "Block 318, Manama",
                 "Pizza", 4.2, true);

@@ -9,13 +9,13 @@ package com.ofos.presentation;
 
 import com.ofos.business.RestaurantService;
 import com.ofos.data.RestaurantRepository;
-import org.junit.Before;
-import org.junit.After;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
-import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantControllerTest {
 
@@ -23,7 +23,7 @@ public class RestaurantControllerTest {
     private PrintStream originalOut;
     private java.io.InputStream originalIn;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         originalOut = System.out;
         originalIn  = System.in;
@@ -31,7 +31,7 @@ public class RestaurantControllerTest {
         System.setOut(new PrintStream(outputStream));
     }
 
-    @After
+    @AfterEach
     public void tearDown() {
         System.setOut(originalOut);
         System.setIn(originalIn);

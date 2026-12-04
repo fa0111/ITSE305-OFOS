@@ -8,17 +8,17 @@ package com.ofos.data;
  */
 
 import com.ofos.model.Restaurant;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import java.util.List;
 import java.util.Optional;
-import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantRepositoryTest {
 
     private RestaurantRepository repository;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         repository = new RestaurantRepository();
     }
