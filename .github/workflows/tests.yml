@@ -58,17 +58,17 @@ jobs:
           -cp "out/fatima:lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar:lib/junit4.jar:lib/hamcrest.jar:lib/junit-vintage.jar:lib/junit-platform-engine.jar:lib/junit-platform-launcher.jar" \
           --scan-classpath || true
 
-    - name: Compile and Test Khalid UC02
+    - name: Compile and Test Hussain UC02
       run: |
-        mkdir -p out/khalid
-        find "./Khalid-UC02" -name "*.java" \
+        mkdir -p out/hussain
+        find "./Hussain-UC02" -name "*.java" \
           -not -name "RegressionTest*.java" \
           -not -name "ErrorTest*.java" \
           -print0 | xargs -0 javac \
           -cp "lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
-          -d out/khalid || true
+          -d out/hussain || true
         java -jar lib/junit-standalone.jar \
-          -cp "out/khalid:lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
+          -cp "out/hussain:lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
           --scan-classpath || true
 
     - name: Compile and Test Ali UC04
