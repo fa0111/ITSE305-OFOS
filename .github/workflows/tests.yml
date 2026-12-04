@@ -65,10 +65,10 @@ jobs:
           -not -name "RegressionTest*.java" \
           -not -name "ErrorTest*.java" \
           -print0 | xargs -0 javac \
-          -cp "lib/junit4.jar:lib/hamcrest.jar" \
+          -cp "lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
           -d out/khalid || true
         java -jar lib/junit-standalone.jar \
-          -cp "out/khalid:lib/junit4.jar:lib/hamcrest.jar:lib/junit-vintage.jar:lib/junit-platform-engine.jar:lib/junit-platform-launcher.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
+          -cp "out/khalid:lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
           --scan-classpath || true
 
     - name: Compile and Test Ali UC04
