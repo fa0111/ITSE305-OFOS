@@ -1,8 +1,8 @@
 package com.ofos.business;
 
 /**
- * Student: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
