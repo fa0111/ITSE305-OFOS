@@ -84,6 +84,17 @@ jobs:
           -cp "out/ali:lib/junit-jupiter-api.jar:lib/junit-platform-commons.jar:lib/opentest4j.jar" \
           --scan-classpath || true
 
+    - name: Compile and Test Yaseen UC04
+      run: |
+        mkdir -p out/yaseen
+        find ./Yaseen-UC04 -name "*.java" -print0 | xargs -0 javac \
+          -encoding UTF-8 \
+          -cp "lib/junit-standalone.jar" \
+          -d out/yaseen
+        java -jar lib/junit-standalone.jar \
+          -cp out/yaseen \
+          --scan-classpath
+
     - name: Compile and Test Demo
       run: |
         mkdir -p out/demo
