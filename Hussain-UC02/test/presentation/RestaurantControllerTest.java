@@ -1,21 +1,21 @@
-package com.ofos.presentation;
+package presentation;
 
 /**
- * Author: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  * Test Class: RestaurantControllerTest — tests the Presentation Layer
  */
 
-import com.ofos.business.RestaurantService;
-import com.ofos.data.RestaurantRepository;
-import org.junit.Before;
-import org.junit.After;
-import org.junit.Test;
+import business.RestaurantService;
+import data.RestaurantRepository;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
-import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantControllerTest {
 
@@ -23,7 +23,7 @@ public class RestaurantControllerTest {
     private PrintStream originalOut;
     private java.io.InputStream originalIn;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         originalOut = System.out;
         originalIn  = System.in;
@@ -31,7 +31,7 @@ public class RestaurantControllerTest {
         System.setOut(new PrintStream(outputStream));
     }
 
-    @After
+    @AfterEach
     public void tearDown() {
         System.setOut(originalOut);
         System.setIn(originalIn);

@@ -1,12 +1,11 @@
-package com.ofos.data;
+package data;
 
 /**
- * Student: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.model.Restaurant;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;

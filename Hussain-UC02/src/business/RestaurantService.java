@@ -1,15 +1,16 @@
-package com.ofos.business;
+package business;
 
 /**
- * Student: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import data.RestaurantRepository;
+import data.Restaurant;
 
 import java.util.List;
+import java.util.NoSuchElementException;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
@@ -49,7 +50,7 @@ public class RestaurantService {
                 restaurantRepository.findById(restaurantId.trim());
 
         if (found.isEmpty()) {
-            throw new RestaurantNotFoundException(
+            throw new NoSuchElementException(
                     "No restaurant found with ID: " + restaurantId);
         }
 

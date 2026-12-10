@@ -1,21 +1,21 @@
-package com.ofos.model;
+package data;
 
 /**
- * Author: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  * Test Class: RestaurantTest — tests the Restaurant domain entity
  */
 
-import org.junit.Before;
-import org.junit.Test;
-import static org.junit.Assert.*;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantTest {
 
     private Restaurant restaurant;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         restaurant = new Restaurant("R001", "Pizza Hut", "Block 318, Manama",
                 "Pizza", 4.2, true);
