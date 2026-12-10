@@ -1,4 +1,4 @@
-package com.ofos.presentation;
+package presentation;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -7,8 +7,8 @@ package com.ofos.presentation;
  * Test Class: RestaurantControllerTest — tests the Presentation Layer
  */
 
-import com.ofos.business.RestaurantService;
-import com.ofos.data.RestaurantRepository;
+import business.RestaurantService;
+import data.RestaurantRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;

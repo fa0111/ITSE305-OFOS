@@ -1,4 +1,4 @@
-package com.ofos.business;
+package business;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -7,8 +7,8 @@ package com.ofos.business;
  * Test Class: UC02TestCasesTest — tests the UC-02 Excel test cases
  */
 
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import data.RestaurantRepository;
+import data.Restaurant;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.MethodOrderer;

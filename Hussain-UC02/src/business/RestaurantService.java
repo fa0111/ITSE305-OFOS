@@ -1,4 +1,4 @@
-package com.ofos.business;
+package business;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -6,8 +6,8 @@ package com.ofos.business;
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import data.RestaurantRepository;
+import data.Restaurant;
 
 import java.util.List;
 import java.util.NoSuchElementException;

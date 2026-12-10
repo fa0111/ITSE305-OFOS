@@ -1,4 +1,4 @@
-package com.ofos.data;
+package data;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -6,7 +6,6 @@ package com.ofos.data;
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.model.Restaurant;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;

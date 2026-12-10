@@ -1,4 +1,4 @@
-package com.ofos.data;
+package data;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -7,7 +7,6 @@ package com.ofos.data;
  * Test Class: RestaurantRepositoryTest — tests the Data Layer
  */
 
-import com.ofos.model.Restaurant;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import java.util.List;

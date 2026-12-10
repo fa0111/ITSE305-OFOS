@@ -1,4 +1,4 @@
-package com.ofos.business;
+package business;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -7,8 +7,8 @@ package com.ofos.business;
  * Test Class: RestaurantServiceTest — tests the Business Logic Layer
  */
 
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import data.RestaurantRepository;
+import data.Restaurant;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import java.util.List;

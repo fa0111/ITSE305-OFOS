@@ -1,4 +1,4 @@
-package com.ofos.presentation;
+package presentation;
 
 /**
  * Student: Hussain Ahmed Jasim
@@ -6,9 +6,9 @@ package com.ofos.presentation;
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.business.RestaurantService;
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import business.RestaurantService;
+import data.RestaurantRepository;
+import data.Restaurant;
 import java.util.List;
 import java.util.Scanner;
 

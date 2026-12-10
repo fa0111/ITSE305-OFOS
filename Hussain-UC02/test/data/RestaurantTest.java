@@ -1,4 +1,4 @@
-package com.ofos.model;
+package data;
 
 /**
  * Student: Hussain Ahmed Jasim
