@@ -7,6 +7,7 @@ import presentation.CartUI;
  * ============================================================
  * OFOS - Online Food Ordering System
  * UC-04: Add to Cart
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * ============================================================
  *
  * MAIN - Application Entry Point

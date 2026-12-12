@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for data.CatalogRepository (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Checks the seeded data and lookups for valid, unknown, null and padded IDs.
  */
 class CatalogRepositoryTest {

@@ -11,6 +11,7 @@ import java.util.List;
  * ============================================================
  * OFOS - Online Food Ordering System
  * UC-04: Add to Cart
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * ============================================================
  *
  * BUSINESS LAYER - CartService

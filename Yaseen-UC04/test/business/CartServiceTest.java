@@ -12,6 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit and integration tests for business.CartService (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Each business rule (BR1-BR5) is tested with valid, invalid and boundary
  * inputs, using a fresh CartRepository and CatalogRepository per test.
  */

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for data.CartItem (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Covers quantity validation, subtotal rounding and immutability.
  */
 class CartItemTest {

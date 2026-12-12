@@ -1,6 +1,6 @@
 # OFOS — UC-04: Add to Cart (ITSE403)
 
-Tester: Yaseen Mohamed Mesbah — based on the ITSE305 UC-04 code by Ali Hasan Juma.
+Author and tester: Yaseen Mohamed Mesbah
 
 ## Run on Windows (Command Prompt, inside this folder)
 

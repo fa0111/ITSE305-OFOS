@@ -14,6 +14,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Tests for presentation.CartUI (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Output is captured in a buffer so the printed text can be checked.
  * These tests run the full Presentation -> Business -> Data stack.
  */

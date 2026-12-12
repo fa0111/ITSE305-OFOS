@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for business.CartResult (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Checks the success() and failure() factory methods.
  */
 class CartResultTest {

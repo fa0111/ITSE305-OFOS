@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for data.CatalogItem (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Covers the getters and the stock boundary of isInStock(): 0 vs 1 vs many.
  */
 class CatalogItemTest {

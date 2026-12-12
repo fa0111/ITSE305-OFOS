@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for data.CartRepository (UC-04 Add to Cart).
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * Covers save/replace, lookups, removal, clearing and the read-only list.
  */
 class CartRepositoryTest {

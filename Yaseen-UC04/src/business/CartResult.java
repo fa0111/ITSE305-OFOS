@@ -4,6 +4,7 @@ package business;
  * ============================================================
  * OFOS - Online Food Ordering System
  * UC-04: Add to Cart
+ * Author: Yaseen Mohamed Mesbah (ITSE403)
  * ============================================================
  *
  * BUSINESS LAYER - CartResult (Data Transfer Object)
