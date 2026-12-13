@@ -1,24 +1,23 @@
-package com.ofos.data;
+package data;
 
 /**
- * Author: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  * Test Class: RestaurantRepositoryTest — tests the Data Layer
  */
 
-import com.ofos.model.Restaurant;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import java.util.List;
 import java.util.Optional;
-import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantRepositoryTest {
 
     private RestaurantRepository repository;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         repository = new RestaurantRepository();
     }

@@ -1,24 +1,25 @@
-package com.ofos.business;
+package business;
 
 /**
- * Author: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  * Test Class: RestaurantServiceTest — tests the Business Logic Layer
  */
 
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
-import org.junit.Before;
-import org.junit.Test;
+import data.RestaurantRepository;
+import data.Restaurant;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import java.util.List;
-import static org.junit.Assert.*;
+import java.util.NoSuchElementException;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class RestaurantServiceTest {
 
     private RestaurantService service;
 
-    @Before
+    @BeforeEach
     public void setUp() {
         RestaurantRepository repository = new RestaurantRepository();
         service = new RestaurantService(repository);
@@ -44,19 +45,25 @@ public class RestaurantServiceTest {
         assertEquals(2, results.size());
     }
 
-    @Test(expected = IllegalArgumentException.class)
+    @Test
     public void testSearchRestaurants_EmptyKeyword_ThrowsException() {
-        service.searchRestaurants("");
+        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class,
+                () -> service.searchRestaurants(""));
+        assertEquals("Search keyword cannot be empty.", ex.getMessage());
     }
 
-    @Test(expected = IllegalArgumentException.class)
+    @Test
     public void testSearchRestaurants_NullKeyword_ThrowsException() {
-        service.searchRestaurants(null);
+        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class,
+                () -> service.searchRestaurants(null));
+        assertEquals("Search keyword cannot be empty.", ex.getMessage());
     }
 
-    @Test(expected = IllegalArgumentException.class)
+    @Test
     public void testSearchRestaurants_BlankKeyword_ThrowsException() {
-        service.searchRestaurants("   ");
+        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class,
+                () -> service.searchRestaurants("   "));
+        assertEquals("Search keyword cannot be empty.", ex.getMessage());
     }
 
     @Test
@@ -65,13 +72,17 @@ public class RestaurantServiceTest {
         assertEquals("Burger Boutique", r.getName());
     }
 
-    @Test(expected = RuntimeException.class)
+    @Test
     public void testGetRestaurantById_InvalidId_ThrowsException() {
-        service.getRestaurantById("R999");
+        NoSuchElementException ex = assertThrows(NoSuchElementException.class,
+                () -> service.getRestaurantById("R999"));
+        assertEquals("No restaurant found with ID: R999", ex.getMessage());
     }
 
-    @Test(expected = IllegalArgumentException.class)
+    @Test
     public void testGetRestaurantById_EmptyId_ThrowsException() {
-        service.getRestaurantById("");
+        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class,
+                () -> service.getRestaurantById(""));
+        assertEquals("Restaurant ID cannot be empty.", ex.getMessage());
     }
 }

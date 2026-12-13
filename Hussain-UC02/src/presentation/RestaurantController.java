@@ -1,14 +1,14 @@
-package com.ofos.presentation;
+package presentation;
 
 /**
- * Student: Khalid Alrashdan
- * Student ID: 202302598
+ * Student: Hussain Ahmed Jasim
+ * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
  */
 
-import com.ofos.business.RestaurantService;
-import com.ofos.data.RestaurantRepository;
-import com.ofos.model.Restaurant;
+import business.RestaurantService;
+import data.RestaurantRepository;
+import data.Restaurant;
 import java.util.List;
 import java.util.Scanner;
 
