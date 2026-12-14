@@ -4,7 +4,7 @@ package business;
  * Student: Hussain Ahmed Jasim
  * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
- * Test Class: UC02TestCasesTest — tests the UC-02 Excel test cases
+ * Test Class: UC02TestCasesTest - tests the UC-02 Excel test cases
  */
 
 import data.RestaurantRepository;

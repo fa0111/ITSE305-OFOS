@@ -4,7 +4,7 @@ package data;
  * Student: Hussain Ahmed Jasim
  * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
- * Test Class: RestaurantRepositoryTest — tests the Data Layer
+ * Test Class: RestaurantRepositoryTest - tests the Data Layer
  */
 
 import org.junit.jupiter.api.BeforeEach;

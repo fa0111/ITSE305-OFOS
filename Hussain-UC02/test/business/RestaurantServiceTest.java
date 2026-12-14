@@ -4,7 +4,7 @@ package business;
  * Student: Hussain Ahmed Jasim
  * Student ID: 202307847
  * Use Case: UC-02 Browse/Search Restaurants
- * Test Class: RestaurantServiceTest — tests the Business Logic Layer
+ * Test Class: RestaurantServiceTest - tests the Business Logic Layer
  */
 
 import data.RestaurantRepository;
